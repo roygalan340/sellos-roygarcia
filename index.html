@@ -24,12 +24,12 @@
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
-        /* Fondo con degradado azul y rojo suave */
-        body { 
-            font-family: 'Segoe UI', sans-serif; 
-            text-align: center; 
-            background: linear-gradient(135deg, #2563eb, #dc2626); 
-            padding: 20px; 
+        /* Fondo de la página */
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            text-align: center;
+            background: linear-gradient(135deg, #2563eb, #dc2626);
+            padding: 20px;
             min-height: 100vh; 
             box-sizing: border-box;
             flex-direction: column;
@@ -38,9 +38,9 @@
             justify-content: center; 
         }
         
-        .tarjeta { 
-            background: white; 
-            border-radius: 25px; 
+        .tarjeta {
+            background-color: white;background-image: url('imagenes/FONDO.jpg');background-repeat: no-repeat;background-position: center;background-size: 100% 100%;
+            border-radius: 25px;
             padding: 40px; 
             box-shadow: 0 15px 35px rgba(0,0,0,0.2); 
             max-width: 350px; 
@@ -59,18 +59,18 @@
             text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
         }
         
-        .logo { width: 100%; height: auto; border-radius: 15px; margin-bottom: 20px; }
-        h1 { color: #333; margin: 10px 0; font-size: 24px; }
-        .nombre-negocio { color: #2563eb; font-weight: bold; font-size: 18px; margin-bottom: 10px; }
-        p { color: #666; margin-bottom: 20px; }
+        .logo { width: 100%; height: auto; border-radius: 15px; margin-bottom: 20px; background: transparent; }
+        h1 { color: #ffffff; margin: 10px 0; font-size: 24px; }
+        .nombre-negocio { color: #ffffff; font-weight: bold; font-size: 18px; margin-bottom: 10px; }
+        p { color: #ffffff; margin-bottom: 20px; }
         
         /* Botones con estilo azul y rojo */
         .boton { display: block; width: 100%; padding: 12px; margin: 10px 0; text-decoration: none; border-radius: 50px; font-weight: 600; color: white; transition: 0.3s; }
         .boton:hover { transform: translateY(-2px); opacity: 0.9; }
         
-        .btn-catalogo { background: #dc2626; } /* Rojo para catálogo */
-        .btn-whatsapp { background: #25d366; } /* Verde WhatsApp (inalterable) */
-        .btn-mapa { background: #4285f4; } /* Azul Google Maps */
+        .btn-catalogo { background: #f5010a; } /* Color del catálogo */
+        .btn-whatsapp { background: #008000; } /* Color del botón de WhatsApp */
+        .btn-mapa { background: #f5010a; } /* Color del mapa */
         
         /* Iconos de redes sociales */
         .redes-sociales {
@@ -109,7 +109,7 @@
 <body>
 
     <div class="tarjeta">
-        <img src="imagenes/tarj.png" alt="Logo" class="logo">
+        <img src="imagenes/cuadro.png" alt="Logo" class="logo">
         <h1>Especialistas en sellos de goma</h1>
         <p class="nombre-negocio">Sellos  RoyGarcia</p>
         <p> Servicios graficos Tarjetas personales, Talonarios, Volantes, Letreros, Trabajos de Imprenta en general.</p>

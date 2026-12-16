@@ -11,12 +11,25 @@
         "pagina_web": "https://imprentagarcia.webnode.es",
         "google_maps": "https://maps.app.goo.gl/xMPi8zv19Q2d3tLs5",
         "correo": "roygalan340@gmail.com",
-        "logo": "tarj.png"
+        "logo": "cuadro.png"
     },
     "listas_precios": [],
     "galeria_trabajos": [],
     "carrusel_principal": [],
     "botones": [],
     "plantilla": "Moderna",
-    "cloudflare_url": "https://sellos-roygarcia.pages.dev"
+    "cloudflare_url": "https://sellos-roygarcia.pages.dev",
+    "colores_personalizados": {
+        "fondo": "",
+        "fondo_tarjeta": "",
+        "botones": "#f5010a",
+        "whatsapp": "#008000",
+        "logo": "",
+        "titulo": "#ffffff",
+        "descripcion": "#ffffff",
+        "nombre": "#ffffff",
+        "texto_botones": ""
+    },
+    "fondo_imagen": "",
+    "fondo_tarjeta_imagen": "FONDO.jpg"
 }
