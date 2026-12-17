@@ -104,6 +104,18 @@
             transform: scale(1.1);
             background: #dc2626;
         }
+
+        /* Adaptación a celulares */
+        *, *::before, *::after { box-sizing: border-box; }
+        html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+        body { margin: 0; padding: clamp(8px, 3vw, 20px); min-height: 100dvh; }
+        .tarjeta { width: 100%; max-width: 430px; padding: clamp(18px, 7vw, 40px); overflow-wrap: anywhere; }
+        img, iframe, video { max-width: 100%; }
+        h1 { font-size: clamp(20px, 6vw, 24px); }
+        p { font-size: clamp(16px, 4.8vw, 20px); }
+        .boton { font-size: clamp(15px, 4.6vw, 20px); }
+        .redes-sociales { flex-wrap: wrap; }
+        .carrusel .carrusel-inner { height: auto; aspect-ratio: 4 / 3; }
     </style>
 </head>
 <body>
